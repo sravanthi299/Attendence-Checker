@@ -8,12 +8,6 @@
 
 ---
 
-## ✨ Features
-- **Unique UI:** Minimalist, clean, and modern design
-- **Smooth Animations:** Subtle transitions and fade-ins for a delightful experience
-- **Responsive:** Works perfectly on mobile and desktop
-- **Customizable Target:** Adjust your attendance goal with a slider
-
 ---
 
 ## 🚀 Getting Started
